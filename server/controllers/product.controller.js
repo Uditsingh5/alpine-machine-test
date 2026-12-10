@@ -15,7 +15,6 @@ export const getAll = async (req, res) => {
     }
 };
 
-// get by Id
 export const getById = async (req, res) => {
     const id = req.id;
     try {

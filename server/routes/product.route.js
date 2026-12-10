@@ -9,10 +9,12 @@ import {
 
 export const productRouter = Router();
 
-productRouter.use("/getAll", getAll);
-productRouter.use("/get/:id", getById);
-productRouter.use("/add", addProduct);
-productRouter.use("/update", update);
-productRouter.use("/remove", remove);
+productRouter.post("/add", addProduct);
+
+productRouter.get("/getAll", getAll);
+productRouter.get("/get/:id", getById);
+
+productRouter.patch("/update", update);
+productRouter.delete("/remove", remove);
 
 export default productRouter;
